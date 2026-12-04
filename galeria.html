@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galería y videos | Conexión Ocupacional</title>
+<meta name="description" content="Tablero educativo sobre terapia ocupacional en Panamá y el mundo.">
+<meta name="theme-color" content="#0B1D51">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="galeria">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+<div class="wrap">
+<div class="topbar-row">
+<a class="brand" href="index.html"><img class="brand-mark" src="assets/logo.png" alt="" width="56" height="56"><span><strong>Portal Conexión Ocupacional</strong><small>Terapia Ocupacional Panamá</small></span></a>
+<div class="top-actions">
+<select class="lang-sel" id="langSel" aria-label="Idioma"><option value="es" lang="es">Español</option><option value="en" lang="en">English</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option></select>
+<div class="up-logo"><img src="fotos/logo-up.png" alt="Logo de la Universidad de Panamá" width="300" height="352"></div>
+<div class="fiec-logo"><img src="fotos/logo-fiec.png" alt="Logo de la Facultad de Informática, Electrónica y Comunicación (FIEC)" width="700" height="533"></div>
+<button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg><span class="sr">Abrir menú</span></button>
+</div>
+</div>
+<nav id="nav" class="nav-scroll" aria-label="Principal"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html">Terapia</a><a href="especialidades.html">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html" aria-current="page">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></nav>
+</div>
+</header>
+<!-- ============================================================
+     BLOQUE · CINTA DE TIPS (marquesina)
+     Para qué sirve: una franja entre el encabezado y el contenido que
+     pasa pequeños tips de terapia ocupacional. Se repite igual en las
+     9 páginas. La segunda lista es una copia (aria-hidden) para que el
+     movimiento sea continuo. El botón Pausar lo maneja main.js.
+     ============================================================ -->
+<section class="tips" aria-label="Tips de terapia ocupacional">
+<div class="wrap tips-row">
+<span class="tips-tag">Tips</span>
+<div class="tips-view"><div class="tips-track"><ul><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul><ul aria-hidden="true"><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul></div></div>
+<button type="button" class="tips-pause" id="tipsPause" aria-pressed="false">Pausar</button>
+</div>
+</section>
+<main id="main">
+<div class="wrap">
+<header class="page-head"><h1>Galería y videos</h1><p class="lead">Las fotografías del carrusel de inicio y los videos del proyecto, para verlos con calma.</p></header>
+<div class="gal-split">
+<section class="sec gal-sec" id="fotos" aria-labelledby="fotos-t"><h2 id="fotos-t">Fotografías</h2>
+<div class="filters" role="toolbar" aria-label="Filtrar galería"><button type="button" class="chip" data-f="all" aria-pressed="true">Todas</button><button type="button" class="chip" data-f="Infantil" aria-pressed="false">Infantil</button><button type="button" class="chip" data-f="Adultos" aria-pressed="false">Adultos</button><button type="button" class="chip" data-f="Mayores" aria-pressed="false">Mayores</button><button type="button" class="chip" data-f="Sensorial" aria-pressed="false">Sensorial</button><button type="button" class="chip" data-f="Motricidad" aria-pressed="false">Motricidad</button><button type="button" class="chip" data-f="Tecnología" aria-pressed="false">Tecnología</button></div>
+<div class="masonry"><button type="button" class="gi" data-tag="Infantil" data-i="0"><img src="fotos/juego.jpg" alt="Niña con pintura en las manos y en la ropa, sonriendo al aire libre."><span class="gi-title">Juego con propósito</span><span class="gi-tag">Infantil</span></button><button type="button" class="gi" data-tag="Adultos" data-i="1"><img src="fotos/cocina.jpg" alt="Mujer cocinando en una cocina luminosa, sosteniendo una olla y una cuchara."><span class="gi-title">Vida diaria</span><span class="gi-tag">Adultos</span></button><button type="button" class="gi" data-tag="Mayores" data-i="2"><img src="fotos/mayores.jpg" alt="Retrato de una mujer mayor sonriendo, al aire libre."><span class="gi-title">Autonomía mayor</span><span class="gi-tag">Mayores</span></button><button type="button" class="gi" data-tag="Sensorial" data-i="3"><img src="fotos/sensorial.jpg" alt="Niña pequeña sosteniendo una cámara de juguete en un cuarto de juegos."><span class="gi-title">Exploración sensorial</span><span class="gi-tag">Sensorial</span></button><button type="button" class="gi" data-tag="Motricidad" data-i="4"><img src="fotos/bloques.jpg" alt="Montón de bloques de construcción de muchos colores."><span class="gi-title">Motricidad fina</span><span class="gi-tag">Motricidad</span></button><button type="button" class="gi" data-tag="Tecnología" data-i="5"><img src="fotos/hogar.jpg" alt="Adulta y dos niños pequeños mirando una tableta juntos en un sofá."><span class="gi-title">Participación en casa</span><span class="gi-tag">Tecnología</span></button></div>
+<p class="src">Fotografías de Unsplash. No documentan una sesión clínica real.</p>
+</section>
+<!-- ============================================================
+     BLOQUE · VIDEOS
+     Para qué sirve: muestra 4 videos incrustados desde YouTube (ya no se suben al repositorio).
+     Los 4 videos actuales son los de Terapia Ocupacional: neurorehabilitación, evaluación, estimulación temprana y úlceras por presión.
+     El título de cada uno es el nombre exacto del archivo.
+     Para poner un video: pega en data-yt el enlace de YouTube (o solo su código) del video correspondiente.
+     Para añadir otro: copia un <figure class="vid"> y cambia data-yt y título.
+     ============================================================ -->
+<section class="sec gal-sec" id="videos" aria-labelledby="videos-t"><h2 id="videos-t">Videos</h2>
+<div class="vids">
+<figure class="vid"><div class="yt" data-yt="https://www.youtube.com/watch?v=NjF-mcxNMOs" data-titulo="El papel de la Terapia Ocupacional en la Neurorehabilitación"></div><figcaption>El papel de la Terapia Ocupacional en la Neurorehabilitación</figcaption></figure>
+<figure class="vid"><div class="yt" data-yt="https://www.youtube.com/watch?v=CDLzhqfTSQE" data-titulo="¿Qué evaluamos en Terapia Ocupacional?"></div><figcaption>¿Qué evaluamos en Terapia Ocupacional?</figcaption></figure>
+<figure class="vid"><div class="yt" data-yt="https://www.youtube.com/watch?v=Ppykz4Cp-lI" data-titulo="Beneficios e importancia de la estimulación temprana"></div><figcaption>Beneficios e importancia de la estimulación temprana</figcaption></figure>
+<figure class="vid"><div class="yt" data-yt="https://www.youtube.com/watch?v=OJjxHaauZdg" data-titulo="Prevención de úlceras por presión en usuarios de sillas de ruedas"></div><figcaption>Prevención de úlceras por presión en usuarios de sillas de ruedas</figcaption></figure>
+</div>
+</section>
+</div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+<button type="button" class="icon-btn" data-lb="prev" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+<figure><img src="" alt=""><figcaption></figcaption><div class="fx-row" style="justify-content:center;margin-top:0.6rem"><button type="button" class="btn" data-lb="close"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg> Cerrar</button></div></figure>
+<button type="button" class="icon-btn" data-lb="next" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap fgrid">
+<div><img class="footer-logo" src="assets/logo.png" alt="Logo de Terapia Ocupacional: Crecer, adaptar, vivir" width="112" height="112" loading="lazy"><h2>Conexión Ocupacional</h2><p>Portal educativo y de divulgación. No es una institución clínica y no ofrece diagnóstico ni tratamiento individual.</p></div>
+<div><h2>Secciones</h2><div class="fcols"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html">Terapia</a><a href="especialidades.html">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></div></div>
+<div><h2>Fuentes</h2><a href="https://wfot.org">WFOT</a><a href="https://www.who.int">OMS</a><a href="https://www.aota.org">AOTA</a><a href="https://www.udelas.ac.pa">UDELAS</a></div>
+</div>
+<p class="wrap aviso aviso-derechos"><span>© 2026 Todos los derechos reservados</span><span>Desarrolladores: Justiniano Figueroa, Marbelina Valdés y Wilfredo Mosquera</span></p>
+</footer>
+<script type="application/json" id="slides-data">[{"src": "fotos/juego.jpg", "alt": "Niña con pintura en las manos y en la ropa, sonriendo al aire libre.", "title": "Juego con propósito", "text": "En la infancia, jugar es la ocupación principal: motricidad, atención y participación.", "tag": "Infantil"}, {"src": "fotos/cocina.jpg", "alt": "Mujer cocinando en una cocina luminosa, sosteniendo una olla y una cuchara.", "title": "Vida diaria", "text": "Cocinar, vestirse o moverse en casa son actividades con sentido, no ejercicios sueltos.", "tag": "Adultos"}, {"src": "fotos/mayores.jpg", "alt": "Retrato de una mujer mayor sonriendo, al aire libre.", "title": "Autonomía mayor", "text": "Seguridad en casa, rutinas y vida social sostienen la participación en la vejez.", "tag": "Mayores"}, {"src": "fotos/sensorial.jpg", "alt": "Niña pequeña sosteniendo una cámara de juguete en un cuarto de juegos.", "title": "Exploración sensorial", "text": "Mirar, tocar y explorar ayuda a organizar los sentidos para actuar en el día a día.", "tag": "Sensorial"}, {"src": "fotos/bloques.jpg", "alt": "Montón de bloques de construcción de muchos colores.", "title": "Motricidad fina", "text": "Agarrar, encajar y construir prepara la mano para escribir, abotonar y comer.", "tag": "Motricidad"}, {"src": "fotos/hogar.jpg", "alt": "Adulta y dos niños pequeños mirando una tableta juntos en un sofá.", "title": "Participación en casa", "text": "La tecnología y el entorno familiar pueden abrir formas de comunicarse y aprender.", "tag": "Tecnología"}]</script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/logo3d.js"></script><script src="assets/js/paginas.js"></script>
+<script src="assets/js/traducciones.js"></script>
+<script src="assets/js/idiomas.js"></script>
+</body>
+</html>

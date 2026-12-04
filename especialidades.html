@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Especialidades | Conexión Ocupacional</title>
+<meta name="description" content="Tablero educativo sobre terapia ocupacional en Panamá y el mundo.">
+<meta name="theme-color" content="#0B1D51">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="especialidades">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+<div class="wrap">
+<div class="topbar-row">
+<a class="brand" href="index.html"><img class="brand-mark" src="assets/logo.png" alt="" width="56" height="56"><span><strong>Portal Conexión Ocupacional</strong><small>Terapia Ocupacional Panamá</small></span></a>
+<div class="top-actions">
+<select class="lang-sel" id="langSel" aria-label="Idioma"><option value="es" lang="es">Español</option><option value="en" lang="en">English</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option></select>
+<div class="up-logo"><img src="fotos/logo-up.png" alt="Logo de la Universidad de Panamá" width="300" height="352"></div>
+<div class="fiec-logo"><img src="fotos/logo-fiec.png" alt="Logo de la Facultad de Informática, Electrónica y Comunicación (FIEC)" width="700" height="533"></div>
+<button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg><span class="sr">Abrir menú</span></button>
+</div>
+</div>
+<nav id="nav" class="nav-scroll" aria-label="Principal"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html">Terapia</a><a href="especialidades.html" aria-current="page">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></nav>
+</div>
+</header>
+<!-- ============================================================
+     BLOQUE · CINTA DE TIPS (marquesina)
+     Para qué sirve: una franja entre el encabezado y el contenido que
+     pasa pequeños tips de terapia ocupacional. Se repite igual en las
+     9 páginas. La segunda lista es una copia (aria-hidden) para que el
+     movimiento sea continuo. El botón Pausar lo maneja main.js.
+     ============================================================ -->
+<section class="tips" aria-label="Tips de terapia ocupacional">
+<div class="wrap tips-row">
+<span class="tips-tag">Tips</span>
+<div class="tips-view"><div class="tips-track"><ul><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul><ul aria-hidden="true"><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul></div></div>
+<button type="button" class="tips-pause" id="tipsPause" aria-pressed="false">Pausar</button>
+</div>
+</section>
+<main id="main">
+<div class="wrap">
+<header class="page-head"><h1>Especialidades</h1><p class="lead">Filtra por etapa de vida o ámbito y abre una ficha.</p></header>
+<div class="filters" role="toolbar" aria-label="Filtrar especialidades"><button type="button" class="chip" data-f="all" aria-pressed="true">Todas</button><button type="button" class="chip" data-f="infancia" aria-pressed="false">Infancia</button><button type="button" class="chip" data-f="adultos" aria-pressed="false">Adultos</button><button type="button" class="chip" data-f="mayores" aria-pressed="false">Mayores</button><button type="button" class="chip" data-f="inclusion" aria-pressed="false">Inclusión</button></div>
+<div class="mods">
+<article class="card" data-cat="infancia"><img src="fotos/juego.jpg" alt=""><div><h2>Pediátrica</h2><p>Juego terapéutico, motricidad fina y gruesa, procesamiento sensorial, habilidades escolares y autonomía infantil.</p><button type="button" class="btn-ghost" data-open="Pediátrica">Ampliar</button></div></article>
+<article class="card" data-cat="adultos"><img src="fotos/cocina.jpg" alt=""><div><h2>Adultos</h2><p>Rehabilitación funcional, autocuidado, miembro superior, adaptación de actividades y reintegración laboral.</p><button type="button" class="btn-ghost" data-open="Adultos">Ampliar</button></div></article>
+<article class="card" data-cat="mayores"><img src="fotos/mayores.jpg" alt=""><div><h2>Adultos mayores</h2><p>Autonomía, prevención de riesgos cotidianos, adaptación del hogar, actividad cognitiva y participación social.</p><button type="button" class="btn-ghost" data-open="Adultos mayores">Ampliar</button></div></article>
+<article class="card" data-cat="adultos"><img src="fotos/hogar.jpg" alt=""><div><h2>Neurológica</h2><p>Ictus, lesión cerebral, enfermedades neurodegenerativas, cognición, coordinación y actividades funcionales.</p><button type="button" class="btn-ghost" data-open="Neurológica">Ampliar</button></div></article>
+<article class="card" data-cat="adultos"><img src="fotos/sensorial.jpg" alt=""><div><h2>Salud mental</h2><p>Rutinas, organización de actividades, habilidades de interacción y participación comunitaria.</p><button type="button" class="btn-ghost" data-open="Salud mental">Ampliar</button></div></article>
+<article class="card" data-cat="inclusion"><img src="fotos/bloques.jpg" alt=""><div><h2>Discapacidad</h2><p>Productos de apoyo, accesibilidad, participación educativa y laboral, independencia.</p><button type="button" class="btn-ghost" data-open="Discapacidad">Ampliar</button></div></article>
+<article class="card" data-cat="inclusion"><img src="fotos/cocina.jpg" alt=""><div><h2>Otras áreas</h2><p>Ergonomía, salud ocupacional, rehabilitación comunitaria, tecnología asistiva y reintegración educativa.</p><button type="button" class="btn-ghost" data-open="Otras áreas">Ampliar</button></div></article></div>
+<section class="sec" id="ficha" hidden></section>
+<p class="src">Descripción general basada en la definición de la WFOT y en áreas habituales de la profesión.</p>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap fgrid">
+<div><img class="footer-logo" src="assets/logo.png" alt="Logo de Terapia Ocupacional: Crecer, adaptar, vivir" width="112" height="112" loading="lazy"><h2>Conexión Ocupacional</h2><p>Portal educativo y de divulgación. No es una institución clínica y no ofrece diagnóstico ni tratamiento individual.</p></div>
+<div><h2>Secciones</h2><div class="fcols"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html">Terapia</a><a href="especialidades.html">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></div></div>
+<div><h2>Fuentes</h2><a href="https://wfot.org">WFOT</a><a href="https://www.who.int">OMS</a><a href="https://www.aota.org">AOTA</a><a href="https://www.udelas.ac.pa">UDELAS</a></div>
+</div>
+<p class="wrap aviso aviso-derechos"><span>© 2026 Todos los derechos reservados</span><span>Desarrolladores: Justiniano Figueroa, Marbelina Valdés y Wilfredo Mosquera</span></p>
+</footer>
+<script type="application/json" id="esp-data">[{"title": "Pediátrica", "text": "Juego terapéutico, motricidad fina y gruesa, procesamiento sensorial, habilidades escolares y autonomía infantil."}, {"title": "Adultos", "text": "Rehabilitación funcional, autocuidado, miembro superior, adaptación de actividades y reintegración laboral."}, {"title": "Adultos mayores", "text": "Autonomía, prevención de riesgos cotidianos, adaptación del hogar, actividad cognitiva y participación social."}, {"title": "Neurológica", "text": "Ictus, lesión cerebral, enfermedades neurodegenerativas, cognición, coordinación y actividades funcionales."}, {"title": "Salud mental", "text": "Rutinas, organización de actividades, habilidades de interacción y participación comunitaria."}, {"title": "Discapacidad", "text": "Productos de apoyo, accesibilidad, participación educativa y laboral, independencia."}, {"title": "Otras áreas", "text": "Ergonomía, salud ocupacional, rehabilitación comunitaria, tecnología asistiva y reintegración educativa."}]</script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/logo3d.js"></script><script src="assets/js/paginas.js"></script>
+<script src="assets/js/traducciones.js"></script>
+<script src="assets/js/idiomas.js"></script>
+</body>
+</html>

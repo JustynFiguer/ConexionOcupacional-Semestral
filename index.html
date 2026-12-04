@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conexión Ocupacional</title>
+<meta name="description" content="Tablero educativo sobre terapia ocupacional en Panamá y el mundo.">
+<meta name="theme-color" content="#0B1D51">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="inicio">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+<div class="wrap">
+<div class="topbar-row">
+<a class="brand" href="index.html"><img class="brand-mark" src="assets/logo.png" alt="" width="56" height="56"><span><strong>Portal Conexión Ocupacional</strong><small>Terapia Ocupacional Panamá</small></span></a>
+<div class="top-actions">
+<select class="lang-sel" id="langSel" aria-label="Idioma"><option value="es" lang="es">Español</option><option value="en" lang="en">English</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option></select>
+<div class="up-logo"><img src="fotos/logo-up.png" alt="Logo de la Universidad de Panamá" width="300" height="352"></div>
+<div class="fiec-logo"><img src="fotos/logo-fiec.png" alt="Logo de la Facultad de Informática, Electrónica y Comunicación (FIEC)" width="700" height="533"></div>
+<button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg><span class="sr">Abrir menú</span></button>
+</div>
+</div>
+<nav id="nav" class="nav-scroll" aria-label="Principal"><a href="index.html" aria-current="page">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html">Terapia</a><a href="especialidades.html">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></nav>
+</div>
+</header>
+<!-- ============================================================
+     BLOQUE · CINTA DE TIPS (marquesina)
+     Para qué sirve: una franja entre el encabezado y el contenido que
+     pasa pequeños tips de terapia ocupacional. Se repite igual en las
+     9 páginas. La segunda lista es una copia (aria-hidden) para que el
+     movimiento sea continuo. El botón Pausar lo maneja main.js.
+     ============================================================ -->
+<section class="tips" aria-label="Tips de terapia ocupacional">
+<div class="wrap tips-row">
+<span class="tips-tag">Tips</span>
+<div class="tips-view"><div class="tips-track"><ul><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul><ul aria-hidden="true"><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul></div></div>
+<button type="button" class="tips-pause" id="tipsPause" aria-pressed="false">Pausar</button>
+</div>
+</section>
+<main id="main">
+<section class="hero-reel" aria-roledescription="carrusel" aria-label="Carrusel de fotografías">
+<div class="reel" data-reel tabindex="0" style="--tx:0;--ty:0">
+<div class="reel-bars" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+<p class="reel-count">1 / 6</p>
+<div class="stage"><figure class="slide on" aria-hidden="false"><img class="reel-photo" src="fotos/juego.jpg" alt="Niña con pintura en las manos y en la ropa, sonriendo al aire libre."></figure><figure class="slide" aria-hidden="true"><img class="reel-photo" src="fotos/cocina.jpg" alt=""></figure><figure class="slide" aria-hidden="true"><img class="reel-photo" src="fotos/mayores.jpg" alt=""></figure><figure class="slide" aria-hidden="true"><img class="reel-photo" src="fotos/sensorial.jpg" alt=""></figure><figure class="slide" aria-hidden="true"><img class="reel-photo" src="fotos/bloques.jpg" alt=""></figure><figure class="slide" aria-hidden="true"><img class="reel-photo" src="fotos/hogar.jpg" alt=""></figure></div>
+<p class="reel-tag" id="cap-kicker">Infantil</p>
+<div class="reel-nav">
+<button type="button" class="icon-btn" id="reel-prev" aria-label="Foto anterior"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+<button type="button" class="icon-btn" id="reel-pause" aria-label="Pausar carrusel" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg></button>
+<button type="button" class="icon-btn" id="reel-next" aria-label="Foto siguiente"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+</div>
+</div>
+<div class="cap-dock">
+<div class="cap-card">
+<h1>Conexión Ocupacional</h1>
+<p class="slide-title" id="cap-title">Juego con propósito</p>
+<p class="lead" id="cap-text">En la infancia, jugar es la ocupación principal: motricidad, atención y participación.</p>
+<p class="sr" id="cap-live" aria-live="polite">Juego con propósito. En la infancia, jugar es la ocupación principal: motricidad, atención y participación.</p>
+</div>
+<aside class="fx-card">
+<div class="mini-phone" aria-hidden="true"><img src="fotos/juego.jpg" alt=""></div>
+<div class="fx-body">
+<p class="slide-title">Máscara y sensor</p>
+<p class="fx-read" id="fx-note">Mueve el cursor sobre la foto. En el teléfono, activa el sensor.</p>
+<p class="fx-read" id="fx-read">Cursor: γ 0°, β 42°</p>
+<div class="fx-row">
+<button type="button" class="btn" id="fx-sensor"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>Activar sensor</button>
+<button type="button" class="btn-ghost" id="fx-mask" aria-pressed="false">Máscara editorial</button>
+</div>
+</div>
+</aside>
+</div>
+</section>
+<div class="wrap">
+<section class="sec"><h2>Lo que puedes consultar</h2><div class="mods"><a class="mod" href="terapia.html"><img src="fotos/cocina.jpg" alt="Persona cocinando"><div><h3>El proceso</h3><p>De la evaluación a los resultados en la vida diaria.</p></div></a><a class="mod" href="especialidades.html"><img src="fotos/bloques.jpg" alt="Bloques de construcción"><div><h3>Áreas</h3><p>Infancia, adultos, neurología, salud mental e inclusión.</p></div></a><a class="mod" href="panama.html"><img src="fotos/mayores.jpg" alt="Mujer mayor"><div><h3>Marco legal</h3><p>Ley 36 de 2010, MINSA y la red de la WFOT.</p></div></a><a class="mod" href="galeria.html"><img src="fotos/juego.jpg" alt="Niña jugando con pintura"><div><h3>Galería</h3><p>Seis fotografías para recorrer las ocupaciones.</p></div></a><a class="mod" href="videoteca.html"><img src="fotos/hogar.jpg" alt="Familia con una tableta"><div><h3>Colaboraciones</h3><p>Fichas educativas y enlaces a fuentes oficiales.</p></div></a><a class="mod" href="recursos.html"><img src="fotos/sensorial.jpg" alt="Niña explorando un juguete"><div><h3>Glosario</h3><p>AVD, AIVD, ocupación, apoyos y preguntas frecuentes.</p></div></a></div></section>
+<section class="sec"><h2>Fechas clave</h2>
+<p class="legend"><span class="pa">Panamá</span><span class="wf">Mundo (WFOT)</span></p>
+<ol class="scale-list">
+<li class="wf" style="--p:0"><time>1952</time><p>Comisión preparatoria en Liverpool: origen de la WFOT.</p></li>
+<li class="pa end" style="--p:78.38"><time>2010</time><p>Ley 36 de Panamá, 2 de agosto: reconoce la profesión.</p></li>
+<li class="wf end under" style="--p:81.08"><time>2012</time><p>La WFOT publica su definición de terapia ocupacional.</p></li>
+<li class="wf end" style="--p:100"><time>2026</time><p>La WFOT aprueba las nuevas Normas Mínimas de Educación.</p></li>
+</ol>
+<p class="src">Fuente: wfot.org; MINSA, Resolución 001 de 2022. Verifica la Ley 36 de 2010 en la Gaceta Oficial.</p></section>
+<section class="sec split"><h2>A quién acompaña la profesión</h2><div class="grid-3 rows"><article class="box"><h3>Niños y adolescentes</h3><p>Coordinación, juego, escritura, conducta sensorial y participación escolar.</p></article><article class="box"><h3>Adultos</h3><p>Recuperación tras lesiones o enfermedades, fatiga, estrés y regreso al trabajo.</p></article><article class="box"><h3>Personas mayores</h3><p>Seguridad en casa, prevención de caídas, memoria, rutinas y vida social.</p></article><article class="box"><h3>Personas con discapacidad</h3><p>Productos de apoyo, accesibilidad, educación inclusiva y empleo.</p></article><article class="box"><h3>Salud mental</h3><p>Organización del día, habilidades sociales y reintegración comunitaria.</p></article><article class="box"><h3>Comunidades</h3><p>Ergonomía, salud ocupacional y rehabilitación basada en la comunidad.</p></article></div></section>
+<section class="sec split"><h2>Proceso, en siete pasos</h2><div class="steps"><article><em>1</em><strong>Evaluación</strong><p>Se conoce a la persona, sus rutinas y su entorno.</p></article><article><em>2</em><strong>Necesidades</strong><p>Se identifica qué actividades son difíciles o importantes.</p></article><article><em>3</em><strong>Objetivos</strong><p>Se acuerdan metas realistas con la persona y su familia.</p></article><article><em>4</em><strong>Plan</strong><p>Se eligen actividades, adaptaciones y apoyos.</p></article><article><em>5</em><strong>Intervención</strong><p>Se practica y se adapta la tarea o el entorno.</p></article><article><em>6</em><strong>Seguimiento</strong><p>Se revisa el progreso y se ajusta el plan.</p></article><article><em>7</em><strong>Resultados</strong><p>Se mira qué cambió en la vida diaria.</p></article></div></section>
+<section class="sec split"><h2>Mitos y realidades</h2><div><div class="grid-3 rows"><article class="box myth"><p class="m"><strong>Mito. </strong>La terapia ocupacional solo “ocupa el tiempo”.</p><p class="r"><strong>Realidad. </strong>Ocupación significa actividad con significado. La intervención parte de evaluación y objetivos.</p></article><article class="box myth"><p class="m"><strong>Mito. </strong>Es solo para personas con discapacidad.</p><p class="r"><strong>Realidad. </strong>Sirve a cualquier persona, de cualquier edad, que quiera mejorar su participación.</p></article><article class="box myth"><p class="m"><strong>Mito. </strong>Es lo mismo que la fisioterapia.</p><p class="r"><strong>Realidad. </strong>Se complementan. La terapia ocupacional se centra en el desempeño de actividades y en el entorno.</p></article></div>
+<p class="src">Definición de referencia: WFOT, Definition of Occupational Therapy (2012).</p>
+<p><a class="btn" href="terapia.html">Ver la terapia ocupacional</a></p></div></section>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap fgrid">
+<div><img class="footer-logo" src="assets/logo.png" alt="Logo de Terapia Ocupacional: Crecer, adaptar, vivir" width="112" height="112" loading="lazy"><h2>Conexión Ocupacional</h2><p>Portal educativo y de divulgación. No es una institución clínica y no ofrece diagnóstico ni tratamiento individual.</p></div>
+<div><h2>Secciones</h2><div class="fcols"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html">Terapia</a><a href="especialidades.html">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></div></div>
+<div><h2>Fuentes</h2><a href="https://wfot.org">WFOT</a><a href="https://www.who.int">OMS</a><a href="https://www.aota.org">AOTA</a><a href="https://www.udelas.ac.pa">UDELAS</a></div>
+</div>
+<p class="wrap aviso aviso-derechos"><span>© 2026 Todos los derechos reservados</span><span>Desarrolladores: Justiniano Figueroa, Marbelicia Valdés y Wilfredo Mosquera</span></p>
+</footer>
+<script type="application/json" id="slides-data">[{"src": "fotos/juego.jpg", "alt": "Niña con pintura en las manos y en la ropa, sonriendo al aire libre.", "title": "Juego con propósito", "text": "En la infancia, jugar es la ocupación principal: motricidad, atención y participación.", "tag": "Infantil"}, {"src": "fotos/cocina.jpg", "alt": "Mujer cocinando en una cocina luminosa, sosteniendo una olla y una cuchara.", "title": "Vida diaria", "text": "Cocinar, vestirse o moverse en casa son actividades con sentido, no ejercicios sueltos.", "tag": "Adultos"}, {"src": "fotos/mayores.jpg", "alt": "Retrato de una mujer mayor sonriendo, al aire libre.", "title": "Autonomía mayor", "text": "Seguridad en casa, rutinas y vida social sostienen la participación en la vejez.", "tag": "Mayores"}, {"src": "fotos/sensorial.jpg", "alt": "Niña pequeña sosteniendo una cámara de juguete en un cuarto de juegos.", "title": "Exploración sensorial", "text": "Mirar, tocar y explorar ayuda a organizar los sentidos para actuar en el día a día.", "tag": "Sensorial"}, {"src": "fotos/bloques.jpg", "alt": "Montón de bloques de construcción de muchos colores.", "title": "Motricidad fina", "text": "Agarrar, encajar y construir prepara la mano para escribir, abotonar y comer.", "tag": "Motricidad"}, {"src": "fotos/hogar.jpg", "alt": "Adulta y dos niños pequeños mirando una tableta juntos en un sofá.", "title": "Participación en casa", "text": "La tecnología y el entorno familiar pueden abrir formas de comunicarse y aprender.", "tag": "Tecnología"}]</script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/logo3d.js"></script>
+<script src="assets/js/carrusel.js"></script>
+<script src="assets/js/traducciones.js"></script>
+<script src="assets/js/idiomas.js"></script>
+</body>
+</html>

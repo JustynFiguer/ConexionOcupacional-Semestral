@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terapia ocupacional | Conexión Ocupacional</title>
+<meta name="description" content="Tablero educativo sobre terapia ocupacional en Panamá y el mundo.">
+<meta name="theme-color" content="#0B1D51">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400..700&display=swap">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body data-page="terapia">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+<div class="wrap">
+<div class="topbar-row">
+<a class="brand" href="index.html"><img class="brand-mark" src="assets/logo.png" alt="" width="56" height="56"><span><strong>Portal Conexión Ocupacional</strong><small>Terapia Ocupacional Panamá</small></span></a>
+<div class="top-actions">
+<select class="lang-sel" id="langSel" aria-label="Idioma"><option value="es" lang="es">Español</option><option value="en" lang="en">English</option><option value="pt" lang="pt">Português</option><option value="fr" lang="fr">Français</option></select>
+<div class="up-logo"><img src="fotos/logo-up.png" alt="Logo de la Universidad de Panamá" width="300" height="352"></div>
+<div class="fiec-logo"><img src="fotos/logo-fiec.png" alt="Logo de la Facultad de Informática, Electrónica y Comunicación (FIEC)" width="700" height="533"></div>
+<button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/></svg><span class="sr">Abrir menú</span></button>
+</div>
+</div>
+<nav id="nav" class="nav-scroll" aria-label="Principal"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html" aria-current="page">Terapia</a><a href="especialidades.html">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></nav>
+</div>
+</header>
+<!-- ============================================================
+     BLOQUE · CINTA DE TIPS (marquesina)
+     Para qué sirve: una franja entre el encabezado y el contenido que
+     pasa pequeños tips de terapia ocupacional. Se repite igual en las
+     9 páginas. La segunda lista es una copia (aria-hidden) para que el
+     movimiento sea continuo. El botón Pausar lo maneja main.js.
+     ============================================================ -->
+<section class="tips" aria-label="Tips de terapia ocupacional">
+<div class="wrap tips-row">
+<span class="tips-tag">Tips</span>
+<div class="tips-view"><div class="tips-track"><ul><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul><ul aria-hidden="true"><li>Divide las tareas del día en pasos pequeños y celebra cada avance.</li><li>Una rutina con dibujos ayuda a los niños a anticipar lo que sigue.</li><li>Sentarse con los pies apoyados mejora la postura al escribir y al comer.</li><li>Los bloques, la plastilina y el recorte fortalecen la motricidad fina.</li><li>Adaptar el hogar —luz, agarraderas y orden— ayuda a conservar la autonomía.</li><li>Las pausas activas cada hora cuidan la espalda, el cuello y las manos.</li><li>Dar tiempo para intentar solo también es parte de la terapia.</li><li>Cada persona avanza a su ritmo: importa participar, no ser perfecto.</li><li>Si tienes dudas sobre el desarrollo, consulta a un terapeuta ocupacional.</li></ul></div></div>
+<button type="button" class="tips-pause" id="tipsPause" aria-pressed="false">Pausar</button>
+</div>
+</section>
+<main id="main">
+<div class="wrap">
+<header class="page-head"><h1>Terapia ocupacional</h1><p class="lead">Del primer encuentro al seguimiento: cómo se desarrolla un proceso.</p></header>
+<section class="sec"><div class="grid-3">
+<article class="box"><h2>Ocupación</h2><p>Es todo aquello que las personas hacen para ocupar su tiempo y dar sentido a su vida: cuidarse, aprender, trabajar, jugar y participar. La WFOT (2012) la describe como una profesión centrada en la persona que promueve salud y bienestar mediante la ocupación.</p></article>
+<article class="box"><h2>Desempeño</h2><p>Es el resultado de la relación entre la persona, su ocupación y su entorno. La intervención puede centrarse en las habilidades, en graduar la actividad o en modificar la casa, la escuela o el trabajo.</p></article>
+<article class="box"><h2>No es una clínica</h2><p>Este tablero explica la profesión. No valora casos ni indica tratamiento. Para eso hace falta un terapeuta ocupacional idóneo.</p></article></div><p class="src">Fuente: WFOT, Definition of Occupational Therapy (2012).</p></section>
+<section class="sec split"><h2>Línea del proceso</h2><div>
+<details class="acc"><summary>Definición</summary><p>Profesión de la salud centrada en ocupaciones significativas.</p></details>
+<details class="acc"><summary>Evolución</summary><p>Surge a inicios del siglo XX. La WFOT se organiza a partir de 1952.</p></details>
+<details class="acc"><summary>Evaluación inicial</summary><p>Se conoce a la persona, su entorno y sus rutinas.</p></details>
+<details class="acc"><summary>Necesidades y objetivos</summary><p>Se definen metas junto a la persona y su familia.</p></details>
+<details class="acc"><summary>Planificación</summary><p>Se eligen actividades, adaptaciones y productos de apoyo.</p></details>
+<details class="acc"><summary>Intervención</summary><p>Se practican actividades con propósito.</p></details>
+<details class="acc"><summary>Seguimiento</summary><p>Se revisan avances y se ajusta el plan.</p></details></div></section>
+<section class="sec split"><h2>Áreas del desempeño</h2><div><div class="grid-3 rows">
+<article class="box"><h3>Vida diaria</h3><p>Vestirse, comer, asearse y moverse. También cocinar, manejar dinero, usar transporte y cuidar el hogar.</p></article>
+<article class="box"><h3>Educación y trabajo</h3><p>Participar en la escuela, adaptar el puesto y volver al empleo después de una lesión.</p></article>
+<article class="box"><h3>Juego, ocio y comunidad</h3><p>El juego es central en la infancia. En adultos, el ocio y la participación social sostienen la salud.</p></article>
+<article class="box"><h3>Entorno y apoyos</h3><p>Barras, iluminación, adaptaciones de baño y cocina, tecnología asistiva y trabajo con la familia.</p></article>
+<article class="box"><h3>Equipo</h3><p>Colabora con medicina, enfermería, fisioterapia, psicología, fonoaudiología, docentes y trabajo social.</p></article>
+<article class="box"><h3>Evidencia</h3><p>Las decisiones se basan en la evaluación de la persona, la investigación disponible y los objetivos acordados.</p></article></div></div></section>
+<section class="sec split"><h2>Paso a paso</h2><div><div class="steps">
+<article><em>1</em><strong>Evaluación</strong><p>Se conoce a la persona, sus rutinas y su entorno.</p></article>
+<article><em>2</em><strong>Necesidades</strong><p>Se identifica qué actividades son difíciles o importantes.</p></article>
+<article><em>3</em><strong>Objetivos</strong><p>Se acuerdan metas realistas con la persona y su familia.</p></article>
+<article><em>4</em><strong>Plan</strong><p>Se eligen actividades, adaptaciones y apoyos.</p></article>
+<article><em>5</em><strong>Intervención</strong><p>Se practica y se adapta la tarea o el entorno.</p></article>
+<article><em>6</em><strong>Seguimiento</strong><p>Se revisa el progreso y se ajusta el plan.</p></article>
+<article><em>7</em><strong>Resultados</strong><p>Se mira qué cambió en la vida diaria.</p></article></div></div></section>
+<section class="sec split"><h2>Ejemplos ilustrativos</h2><div><div class="grid-3 rows">
+<article class="box"><h3>Niño con dificultad para escribir</h3><p>Se mira postura, agarre y coordinación; se trabaja con juego y se ajustan el pupitre y los materiales.</p></article>
+<article class="box"><h3>Adulto tras una lesión de mano</h3><p>Se practican tareas como vestirse o cocinar, se adaptan utensilios y se planifica el regreso al trabajo.</p></article>
+<article class="box"><h3>Persona mayor en casa</h3><p>Se revisan riesgos, se mejoran iluminación y apoyos, y se mantienen rutinas y actividades sociales.</p></article></div><p class="src">Ejemplos con fines educativos. No describen a una persona real.</p></div></section>
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap fgrid">
+<div><img class="footer-logo" src="assets/logo.png" alt="Logo de Terapia Ocupacional: Crecer, adaptar, vivir" width="112" height="112" loading="lazy"><h2>Conexión Ocupacional</h2><p>Portal educativo y de divulgación. No es una institución clínica y no ofrece diagnóstico ni tratamiento individual.</p></div>
+<div><h2>Secciones</h2><div class="fcols"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="terapia.html">Terapia</a><a href="especialidades.html">Especialidades</a><a href="panama.html">Panamá y el mundo</a><a href="galeria.html">Galería</a><a href="videoteca.html">Colaboraciones</a><a href="recursos.html">Recursos</a><a href="contacto.html">Contacto</a></div></div>
+<div><h2>Fuentes</h2><a href="https://wfot.org">WFOT</a><a href="https://www.who.int">OMS</a><a href="https://www.aota.org">AOTA</a><a href="https://www.udelas.ac.pa">UDELAS</a></div>
+</div>
+<p class="wrap aviso aviso-derechos"><span>© 2026 Todos los derechos reservados</span><span>Desarrolladores: Justiniano Figueroa, Marbelina Valdés y Wilfredo Mosquera</span></p>
+</footer>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/logo3d.js"></script><script src="assets/js/paginas.js"></script>
+<script src="assets/js/traducciones.js"></script>
+<script src="assets/js/idiomas.js"></script>
+</body>
+</html>
